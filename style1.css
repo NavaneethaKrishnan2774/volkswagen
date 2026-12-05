@@ -1,0 +1,148 @@
+ #header {
+    background-color: transparent;
+    display: inline-flex;
+    justify-content: space-between;
+    width: 100%;
+    border: 2px solid black;
+    font-weight: bold;
+ }
+
+ #header>h1,
+ .virtusheading {
+    background: linear-gradient(to right, rgb(1, 18, 22), rgb(66, 215, 173));
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+ }
+
+ #header>nav>ul>a>li {
+    display: inline-block;
+    color: rgb(9, 178, 216), rgb(66, 215, 173);
+    text-decoration: none;
+    margin: 15px;
+    box-sizing: border-box;
+    transition: 0.3s ease;
+
+ }
+ #header>nav>ul>a>li:hover{
+   border-color: rgb(66, 215, 173);
+    transform: translateY(-5px);
+    box-shadow: 0 50px 150px rgba(0, 0, 0, 0.2);
+    background: linear-gradient(to right, rgb(156, 0, 0), rgb(4, 255, 184));
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+ }
+
+ #virtus {
+    background-image: url(virtus.webp);
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
+    height: 600px;
+    display: inline-flex;
+    flex-wrap: wrap;
+    margin-top: 50px
+ }
+
+ #intro {
+    display: inline-flex;
+    justify-content: space-evenly;
+    height: 600px;
+    width: 100%;
+    margin-top: 40px;
+
+ }
+
+ #intro>#about-div {
+    width: 500px;
+    height: fit-content;
+    margin: 15px;
+    padding: 25px;
+    border: 2px solid black;
+    border-radius: 25px;
+    flex-wrap: wrap;
+ }
+
+ #intro>#about-div>#heading-para>#about-para {
+    
+    word-spacing: 30px;
+ }
+
+ #intro>#features-div {
+    width: 500px;
+    height: fit-content;
+    flex-wrap: wrap;
+    border: 2px solid black;
+    margin: 15px;
+    border-radius: 25px;
+    padding: 23px;
+    
+ }
+
+
+ .features {
+    background: linear-gradient(to right, rgb(182, 2, 2), rgb(4, 255, 184));
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-align: center;
+ }
+
+
+ #virtus>h1 {
+    text-align: center;
+ }
+
+
+ #virtus-content {
+    color: white;
+    text-align: center;
+ }
+
+ #topselling {
+    display: inline-flex;
+    flex-wrap: wrap;
+    margin-top: 40px;
+    justify-content: center;
+    border: 2px solid black;
+    border-radius: 15px;
+ }
+
+ #topselling>.cars {
+    height: 320px;
+    width: 250px;
+    border: 3px solid black;
+    margin: 15px;
+    box-sizing: border-box;
+    transition: 0.3s ease;
+    flex-basis: 20%;
+ }
+
+ #topselling>.cars>a {
+    text-decoration: none;
+    color: black;
+
+ }
+
+ #topselling>.cars>a>img {
+    height: 180px;
+    width: 100%;
+ }
+
+ #topselling>.cars>a>p {
+
+    width: 200px;
+    text-align: center;
+    padding-left: 20px;
+ }
+
+ #topselling>.cars>a>del {
+    padding: 15px;
+ }
+
+ #topselling>.cars:hover {
+    border-color: rgb(66, 215, 173);
+    transform: translateY(-5px);
+    box-shadow: 0 50px 150px rgba(0, 0, 0, 0.2);
+    background: linear-gradient(to right, rgb(1, 18, 22), rgb(66, 215, 173));
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+ }
