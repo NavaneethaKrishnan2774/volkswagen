@@ -1,0 +1,63 @@
+#banner{
+    background-image: url(images/bannerimage/taigunbanner.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    height: 250px;
+    width: 100%;
+    border: 2px solid black;
+    
+}
+#banner>h1>.outsidespan{
+    background: linear-gradient(to right, rgb(0, 255, 213), rgb(227, 5, 194));
+    background-clip: text;
+    -webkit-text-fill-color: transparent;  
+    
+}   
+#banner>h1>#insidespan{
+    color: rgb(207, 236, 17);
+}
+#banner>h2{
+    color: white;margin-left: 90px;
+}
+#banner>a>button{
+    background-color: rgb(4, 4, 139);
+    color: white;
+    padding:10px 70px 10px 70px;
+    border-radius: 50px;
+    margin: 30px 0px 0px 50px;
+}
+#banner>a>button:hover{
+    cursor: pointer;
+     border-color: rgb(4, 4, 139);
+    transform: translateY(-5px);
+    box-shadow: 0 50px 150px rgba(0, 0, 0, 0.2);
+   
+    background: rgb(4, 4, 139) ;
+    background-clip: text;
+    -webkit-text-fill-color:white;   
+}
+#important{
+    width: 97%;
+    margin: 10px;
+    border: 2px solid black;
+    background-color: #D6EEEE ;
+    padding: 10px;
+}
+#terms{
+    width: 97%;
+    margin: 10px;
+    border: 2px solid black;
+    background-color: #D6EEEE ;
+    padding: 10px;
+}
+#faq{
+    width: 97%;
+    margin: 10px 10px 40px 10px ;
+    border: 2px solid black;
+    background-color: #D6EEEE ;
+    padding: 10px; 
+}
+#important:hover,#terms:hover,#faq:hover{
+    cursor: pointer;
+}

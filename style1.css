@@ -3,20 +3,23 @@
     display: inline-flex;
     justify-content: space-between;
     width: 100%;
-    border: 2px solid black;
+    border: 2px solid white;
     font-weight: bold;
+    background-color: rgb(38, 37, 37);
  }
 
  #header>h1,
  .virtusheading {
-    background: linear-gradient(to right, rgb(1, 18, 22), rgb(66, 215, 173));
+    background: linear-gradient(to right, rgb(2, 56, 68), rgb(66, 215, 173));
     background-clip: text;
     -webkit-text-fill-color: transparent;
  }
 
  #header>nav>ul>a>li {
     display: inline-block;
-    color: rgb(9, 178, 216), rgb(66, 215, 173);
+    background: linear-gradient(to right, rgb(2, 56, 68), rgb(66, 215, 173));
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
     text-decoration: none;
     margin: 15px;
     box-sizing: border-box;
@@ -31,16 +34,23 @@
     background-clip: text;
     -webkit-text-fill-color: transparent;
  }
+ marquee{
+   border: 2px  solid white;
+   background-color: black;
+   color: aliceblue;
+   padding: 8px;
+   
+ }
 
  #virtus {
-    background-image: url(virtus.webp);
+    background-image: url(images/virtus.webp);
     background-repeat: no-repeat;
     background-size: cover;
     width: 100%;
     height: 600px;
     display: inline-flex;
     flex-wrap: wrap;
-    margin-top: 50px
+    margin-top:0px
  }
 
  #intro {
@@ -60,6 +70,17 @@
     border: 2px solid black;
     border-radius: 25px;
     flex-wrap: wrap;
+ }
+
+ #intro>#about-div:hover{
+    border-color: rgb(66, 215, 173);
+    transform: translateY(-5px);
+    box-shadow: 0 10px 10px rgb(66, 215, 173) ;
+ }
+ #intro>#features-div:hover{
+    border-color: rgb(66, 215, 173);
+    transform: translateY(-5px);
+    box-shadow: 0 10px 10px rgb(66, 215, 173) ;
  }
 
  #intro>#about-div>#heading-para>#about-para {
@@ -139,9 +160,9 @@
  }
 
  #topselling>.cars:hover {
-    border-color: rgb(66, 215, 173);
-    transform: translateY(-5px);
-    box-shadow: 0 50px 150px rgba(0, 0, 0, 0.2);
+      border-color: rgb(66, 215, 173);
+      transform: translateY(-5px);
+      box-shadow: 0 50px 150px rgba(0, 0, 0, 0.2);
     background: linear-gradient(to right, rgb(1, 18, 22), rgb(66, 215, 173));
     background-clip: text;
     -webkit-text-fill-color: transparent;

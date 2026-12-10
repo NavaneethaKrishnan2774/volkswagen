@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Your Virtus</title>
+    <link rel="icon" href="images/logo.png">
+    <link rel="stylesheet" href="style1.css">
+   
+    <link rel="stylesheet" href="style5.css">
+    <link rel="stylesheet" href="style8.css">
+</head>
+
+<body>
+    <header id="header">
+        <h1>VOLKSWAGEN</h1>
+        <nav>
+            <ul>
+                <a href="intro.html"><li>HOME</li></a>
+                <a href="book.html"><li>>BOOK ONLINE</li></a>
+                <a href="login.html"><li>LOGIN</li></a>
+            </ul>
+        </nav>
+    </header>
+    <div id="banner">
+        <h1><span class="outsidespan" style="margin-left: 40px;">Take Your</span><span id="insidespan"> POLO</span><span class="outsidespan"> to Home</span></h1>
+        <h2 style="color: white;">Your City. Your Rules. Your Polo & </h2>
+        <h4 style="margin-left: 120px;">Compact Design. Endless Thrill</h4>
+        <a href="testdrive.html"><button>Book Test-Drive</button></a>
+    </div>
+    <div id="form">
+        <form>
+            <table border="2px">
+                <colgroup>
+                <col span="1" style="background-color: #D6EEEE"></colgroup>
+                
+                <thead style="background-color: black;">
+                    <tr>
+                        <td colspan="9" id="thead"><h1> Book Your Car</h1></td>
+                    </tr>
+                </thead>
+
+                <tr>
+                    <td rowspan="3">Car Details</td>
+
+                    <td><label>Variant</label></td>
+
+                    <td >
+                        <div class="variant"><img src="images/variants/polo/Trendline.png"></div>
+                        <input type="radio" name="variant"><label><h5>Trendline</h5></label>   
+                    </td>
+
+                    <td>
+                        <div class="variant"><img src="images/variants/polo/Comfortline.png"></div>
+                        <input type="radio" name="varriant"><label><h5>Comfortline</h5></label> 
+                    </td>
+
+                    <td>
+                        <div class="variant"><img src="images/variants/polo/HIGHLINE PLUS.png" ></div>
+                        <input type="radio" name="variant"><label><h5>Highline Plus</h5></label>
+                    </td>
+
+                    <td>
+                        <div class="variant"><img src="images/variants/polo/GT TSI.png" ></div>
+                        <input type="radio" name="variant"><label><h5>GT TSI</h5></label>   
+                    </td>
+                </tr>
+
+                <tr>
+                    <td><label>Fuel <br>Type</label></td>
+                    <td colspan="7"><input type="radio" name="fuel"><label>Petrol</label>
+                        <input type="radio" name="fuel"><label>Diesel</label></td>
+                </tr>
+
+                <tr>
+                    <td>Variant <br>Colour</td>
+                    <td>
+                        <div class="Vcolour"><img src="images/colours/polo/candy white.png"></div>
+                        <input type="radio" name="Variant-colour"><label><h5>Candy White</h5></label>
+                    </td>
+
+                    <td>
+                        <div class="Vcolour"><img src="images/colours/polo/REFLEX SILVER.png"></div>
+                        <input type="radio" name="Variant-colour"><label><h5>Reflex Silver</h5></label>
+                    </td>
+
+                    <td>
+                        <div class="Vcolour"><img src="images/colours/polo/Carbon Steel (Grey).png"></div>
+                        <input type="radio" name="Variant-colour"><label><h5>Carbon Steel (Grey)</h5></label>
+                    </td>
+
+                    <td>
+                        <div class="Vcolour"><img src="images/colours/polo/flashred.png"></div>
+                        <input type="radio" name="Variant-colour"><label><h5>Flash Red</h5></label>
+                    </td>
+
+                    <td>
+                        <div class="Vcolour"><img src="images/colours/polo/SUNSET RED.png"></div>
+                        <input type="radio" name="Variant-colour"><label><h5>Sunset Red</h5></label>
+                    </td>
+
+                    <td>
+                        <div class="Vcolour"><img src="images/colours/polo/TOFFEE BROWN.png"></div>
+                        <input type="radio" name="Variant-colour"><label><h5>Toffee Brown<br>Grey</h5></label>
+                    </td>
+
+                    tt<td>
+                        <div class="Vcolour"><img src="images/colours/polo/LAPIZ BLUE.png"></div>
+                        <input type="radio" name="Variant-colour"><label><h5>Lapiz Blue</h5></label>
+                    </td>
+
+                </tr>
+
+                <tr>
+                    <td rowspan="3">Customer <br>Details</td>
+                    <td colspan="2"><label>Full Name</label></td>
+                    <td colspan="2"><input type="text" placeholder="EX:Navaneeth...."></td>
+                    <td colspan="2"><label>Mobile Number</label></td>
+                    <td colspan="2"><input type="number" placeholder="EX:+91 9087654312"></td>
+                </tr>
+                <tr>
+                    <td colspan="2"><label>Email</label></td>
+                    <td colspan="2"><input type="email" placeholder="EX:volkswagen@gmail.com"></td>
+                    <td colspan="2">j<labe>City</labe></td>
+                    <td colspan="2"><input type="text"></td>
+                </tr>
+                <tr>
+                    <td colspan="2"><label>Address</label></td>
+                    <td colspan="2"><textarea></textarea></td>
+                    <td colspan="2"><label>Pincode</label></td>
+                    <td colspan="2"><input type="number"></td>
+                </tr>
+                <tr>
+                    <td><label>Dealership <br>Selection</label></td>
+                    <td colspan="3"><label>State</label>
+                    <br>
+                    <select>
+                        <option>Select the state</option>
+                        <option>Tamil Nadu</option>
+                        <option>Karnataka</option>
+                        <option>Kerala</option>
+                        <option>Andhra Pradesh</option>
+                    </select>
+                    <td colspan="2.5"><label>City</label>
+                    <br>
+                    <select >
+                        <option>Select the city</option>
+                        <option>White Field</option>
+                        <option>Coimbatore</option>
+                        <option>Chennai</option>
+                        <option>Silk Board</option>
+                    </select>
+                    </td>
+                    <td colspan="3"><label>Dealership</label>
+                    <br>
+                    <select >
+                        <option>Select the Dealership</option>
+                        <option>Volkswagen Coimbatore Mettupalayam Road - Showroom & Service</option>
+                        <option>Volkswagen Salem - Showroom & Service</option>
+                        <option>Volkswagen Bangalore South JP Nagar - Showroom</option>
+                        <option>Volkswagen Bangalore Koramangala - Showroom</option>
+                        <option>Volkswagen Bangalore North Outer Bellary Ring Road - Showroom</option>
+                        <option>Volkswagen Whitefield</option>
+                    </select>
+                </td>
+                </tr>
+                <tr>
+                    <td><labe>Booking Details</labe></td>
+                    <td colspan="2"><label>Preferred Booking <br>Date</label><br>
+                    <input type="date"></td>
+                    <td colspan="2"><label>Preferred Contact Time</label><br>
+                        <select>
+                        <option>10:00 AM</option>
+                        <option>10:30 AM</option>
+                        <option>11:00 AM</option>
+                        <option>11:30 AM</option>
+                        <option>12:00 PM</option>
+                    </select>
+                </td>
+                <td colspan="4"><h3 style="margin: 0px;">Booking Amount</h3>
+                     <div id="pricetag" style=" display: inline-block;"><h2> ₹ 25,000</h2></div>
+                    <p style="display: inline-block;">(Refundable as per <br>the dealership Policy)</p>
+                </tr>
+            </table>
+        </form>
+    </div>
+     <section style="margin-left: 60px;"><input type="checkbox" style="display: inline-block;"><h4 style="display: inline-block;">I have read and agree to <a href="">Terms & Conditions, Privacy Policy</a> and <a href="">Booking Guidelines</a></h5></section>
+    <div id="important">
+        <details>
+            <summary>Important Information</summary>
+            <ol>
+                <li>Please verify the selected vehicle model, variant and exterior colour before submitting your booking.</li>
+                <li>Vehicle availability may vary depending on the selected dealership.</li>
+                <li>The estimated on-road price may vary based on location, taxes and additional accessories.</li>
+                <li>A dealership representative will contact you to confirm your booking details.</li>
+                <li>Please provide a valid mobile number and email address for communication.</li>
+                <li>Booking confirmation is subject to dealership verification.</li>
+                <li>Delivery dates are estimates and may change depending on vehicle availability.</li>
+            </ol>
+        </details>
+    </div>
+    <div id="terms">
+       <details>
+        <summary>Terms & Condition</summary>
+    <ol>
+        <li>
+            <strong>Booking Policy</strong>
+            <ul>
+                <li>All bookings are subject to vehicle availability.</li>
+                <li>Booking submission does not guarantee vehicle allocation.</li>
+            </ul>
+        </li>
+
+        <li>
+            <strong>Customer Information</strong>
+            <ul>
+                <li>Customers must provide accurate information.</li>
+                <li>Incorrect details may delay booking confirmation.</li>
+            </ul>
+        </li>
+
+        <li>
+            <strong>Payment Policy</strong>
+            <ul>
+                <li>Booking amount will be communicated by the dealership.</li>
+                <li>Payments must be made through approved channels.</li>
+                <li>Refunds are subject to dealership policy.</li>
+            </ul>
+        </li>
+
+        <li>
+            <strong>Pricing Policy</strong>
+            <ul>
+                <li>Displayed prices are estimates.</li>
+                <li>Final prices will be confirmed by the dealership.</li>
+            </ul>
+        </li>
+
+        <li>
+            <strong>Cancellation Policy</strong>
+            <ul>
+                <li>Customers can request booking cancellation through the dealership.</li>
+                <li>Refunds will follow the applicable cancellation policy.</li>
+            </ul>
+        </li>
+
+        <li>
+            <strong>Final Confirmation</strong>
+            <ul>
+                <li>The dealership will contact customers for verification.</li>
+                <li>Final vehicle allocation depends on availability.</li>
+            </ul>
+        </li>
+    </ol>
+
+       </details>
+    </div>
+    <div id="faq">
+       <details>
+        <summary>FAQs</summary>
+            <ol>
+                <li>
+                <strong>How can I book a Volkswagen car?</strong>
+                    <ul>
+                        <li>Select your preferred model, variant and colour.</li>
+                        <li>Enter your details and submit the booking form.</li>
+                    </ul>
+                </li>
+
+                <li>
+                <strong>Can I choose my preferred car colour?</strong>
+                    <ul>
+                        <li>Yes, you can select from the available colour options.</li>
+                </ul>
+                </li>
+
+                <li>
+                <strong>Can I change my selected model or variant?</strong>
+                    <ul>
+                        <li>Contact your dealership to request changes.</li>
+                        <li>Changes depend on vehicle availability.</li>
+                     </ul>
+                </li>
+
+                <li>
+                <strong>How will I receive booking confirmation?</strong>
+                    <ul>
+                        <li>The dealership will contact you through your registered mobile number or email.</li>
+                    </ul>
+                </li>
+
+                <li>
+                <strong>Is the booking amount refundable?</strong>
+                    <ul>
+                        <li>Refund eligibility depends on the dealership's refund policy.</li>
+                    </ul>
+                </li>
+
+                <li>
+                <strong>Can I cancel my car booking?</strong>
+                    <ul>
+                        <li>Yes, contact your selected dealership to request cancellation.</li>
+                    </ul>
+                </li>
+
+                <li>
+                <strong>How can I check the delivery date?</strong>
+                    <ul>
+                        <li>Contact your dealership for the estimated delivery timeline.</li>
+                    </ul>
+                </li>
+
+                <li>
+                <strong>Can I apply for car finance?</strong>
+                    <ul>
+                        <li>Yes, you can request finance assistance from the dealership.</li>
+                    </ul>
+                </li>
+
+                <li>
+                <strong>Can I exchange my existing vehicle?</strong>
+                    <ul>
+                        <li>Yes, you can enquire about vehicle exchange options at the dealership.</li>
+                    </ul>
+                </li>
+
+                <li>
+                <strong>Can I select a different dealership?</strong>
+                    <ul>
+                        <li>Yes, select another available dealership before submitting your booking.</li>
+                    </ul>
+                </li>
+            </ol>
+       </details>
+    </div>
+</body>
+</html>

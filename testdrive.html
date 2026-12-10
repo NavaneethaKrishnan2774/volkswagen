@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car Booking</title>
+    <link rel="icon" href="images/logo.png">
+    <link rel="stylesheet" href="style1.css">
+    <link rel="stylesheet" href="style3.css">
+</head>
+<body>
+    <header id="header" style="padding: 0px;">
+        <h1>VOLKSWAGEN</h1>
+        <nav>
+            <ul>
+                <a href="intro.html"><li>HOME</li></a>
+                <a href="book.html"><li>BOOK</li></a>
+                <a href=""><li>LOGIN</li></a>
+            </ul>
+        </nav>
+    </header>
+    <div id="banner">
+        <h2>Book a <span>Test Drive</span></h2>
+        <p>Experience the power,comfort and inovation of Volkswagen</p>
+        <div id="insidebanner">
+            <img src="images/booking/steer.png" class="image">
+            <h3>Choose Model|</h3>
+            <img src="images/testdrive/calender.png" class="image">
+            <h3>Pick Date & Time|</h3>
+            <img src="images/testdrive/tick.png" class="image">
+            <h3>Confirm & Drive|</h3>
+        </div>       
+    </div>
+    <form >
+        <table border="2px">
+            <colgroup>
+                <col span="1" style="background-color: #D6EEEE">
+            </colgroup>
+            <tr id="top">
+                <td colspan="5"><label><img src="images/booking/steer.png" class="image"><h4 style="display: inline-block;">Test Drive Details</h4></label></td>
+            </tr>
+            <tr>
+                <td> <label>🚘 Model Selection</label></td>
+                <td><input type="radio" name="Model"><label>Virtus</label><img src="images/cars/virtus.png" style="height: 50px;width: 50px;"></td> <td><input type="radio" name="Model"><label>Taigun</label><img src="images/cars/taigun.png" style="height: 50px;width: 50px;"></td> <td><input type="radio" name="Model"><label>Vento</label><img src="images/cars/vento.png" style="height: 50px;width: 50px;"></td> <td><input type="radio" name="Model"><label>Polo<img src="images/cars/polo.png" style="height: 50px;width: 50px;"></label></td>
+            </tr>
+            <tr>
+                <td rowspan="4">👤 Customer <br> Details</td>
+                
+                <tr>
+                    <td ><label>FullName :</label></td>
+                    <td colspan="3"><input type="text" placeholder="Enter your name"></td>
+                </tr>
+                <tr>
+                    <td><label>Mobile Nummber :</label></td>
+                    <td colspan="3"><input type="number" placeholder="Enter your number"></td>
+                </tr>
+                <tr>
+                    <td><label>Email ID :</label></td>
+                    <td colspan="3"><input type="email" placeholder="enter your email id"></td>
+                </tr>
+            </tr>
+            <tr>
+                <td rowspan="3"><label>📍 Nearby Branch <br> Selection</label></td>
+                <tr>
+                    <td><label>Select Dealership</label></td>
+                <td colspan="3">
+                    <select>
+                        <option>Choose a nearby branch</option>
+                        <option>Whitefield</option>
+                        <option>Silk Board</option>
+                        <option>Marathalli</option>
+                        <option>Electronic City</option>
+                    </select>
+                </td>
+                </tr>
+                <tr>
+                    <td><label>city</label></td>
+                    <td colspan="3"><input type="text" placeholder="select city"></td>
+                </tr>       
+            </tr>
+            <tr>
+                <td><label> 🗓️Time Slot</label></td>
+                    <td><label>Preferred Date</label></td>
+                    <td><input type="date"></td>
+                    <td ><label>Preferred Time</label></td>
+                    <td><select>
+                        <option>09:00 AM</option>
+                        <option>10:00 AM</option>
+                        <option>10:00 AM</option>
+                        <option>11:00 AM</option>
+                        <option>01:00 PM</option>
+                        <option>04:00 AM</option>
+                    </select>
+                </td>    
+            </tr>
+            <tr>
+                <td colspan="5"><a href=""><button id="submit">Book Test Drive</button></a> <a href=""><button id="reset">Reset</button></a></td>
+            </tr>
+        </table>
+    </form>
+    <div id="important">
+        <details>
+            <summary>Important Information</summary>
+            <h3>Before Your Test Drive</h3>
+            <ol>
+                <li>Please carry a valid driving licence when visiting the dealership.</li>
+                <li>Arrive at the selected dealership at least 10 minutes before your scheduled time.</li>
+                <li>Test drives are subject to vehicle availability and dealership confirmation.</li>
+                <li>Select your preferred Volkswagen model while submitting the booking request.</li>
+                <li>A dealership representative may contact you to confirm your appointment.</li>
+            </ol>
+            <h3>Booking Guidelines</h3>
+            <ol>
+                <li>Test drive appointments are available only during dealership operating hours</li>
+                <li>Customers must meet the applicable legal driving requirements.</li>
+                <li>6Any changes to the appointment should be communicated to the dealership in advance.</li>
+            </ol>
+        </details>
+    </div>
+    <div id="terms">
+       <details>
+        <summary>Terms & Condition</summary>
+         <ol>
+            <li>The customer must possess a valid driving licence.</li>
+            <li>The customer must meet the applicable legal age requirements for driving.</li>
+            <li>Test drive bookings are subject to vehicle availability.</li>
+            <li>The selected date and time are subject to dealership confirmation.</li>
+            <li>The customer must follow all safety instructions provided by the dealership representative.</li>
+            <li>Reckless driving or violation of traffic rules during the test drive is strictly prohibited.</li>
+            <li>Volkswagen reserves the right to reschedule or cancel a test drive if necessary.</li>
+            <li>Personal information provided during booking will be handled according to the applicable privacy policy.</li>
+        </ol>
+       </details>
+    </div>
+    <div id="faq">
+       <details>
+        <summary>FAQs</summary>
+         <ol>
+            <li>How can I book a Volkswagen test drive?</li>
+            <p>Select your preferred model, enter your personal details, choose a nearby dealership and select your preferred date and time.</p>
+            <li>Is booking a test drive free?</li>
+            <p>Yes, a standard test drive booking does not require a booking fee. Confirm any specific conditions with your dealership.</p>
+            <li>Can I choose any Volkswagen model?</li>
+            <p>You can request your preferred model, subject to availability at the selected dealership.</p>
+            <li>Do I need a driving licence?</li>
+            <p>Yes, you must carry a valid driving licence when attending the test drive.</p>
+            <li>Can I reschedule my test drive?</li>
+            <p>Yes, contact your selected dealership in advance to request a change.</p>
+            <li>How will I receive booking confirmation?</li>
+            <p>The dealership may contact you through your registered mobile number or email.</p>
+            <li>Can I cancel my test drive booking?</li>
+            <p>Yes, contact the dealership to cancel your appointment.</p>
+
+        </ol>
+       </details>
+    </div>
+</body>
+</html>
